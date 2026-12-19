@@ -11,3 +11,6 @@ int8/uint8 activations, int32 accumulators, fixed-point requantization after Jac
 Not done here (no ARM toolchain or board was available): code size and timing on a real target. The unpack routine handles
 b <= 8 bits. The input quantization (a_i = round(127 x_i / s_i)) and the final scaling u = acc * CTRL_OUT_SCALE (then saturation)
 are done by the caller.
+## Hardware validation (v2)
+`pico/` contains the RP2040 benchmark used in Section VII-E (measured cycles, integer vs float32, SRAM vs flash).
+See `pico/README.md`; raw logs are in `pico/results/`.

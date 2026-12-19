@@ -71,3 +71,6 @@ V. Singh, *Quantized Neural Feedback Control: How Much Rounding Can a Certified 
 
 ## License
 MIT (see `LICENSE`).
+
+## Hardware validation (v2)
+The RP2040 (Raspberry Pi Pico) benchmark, exhaustive on-chip check and flash-size tool are in `embedded/pico/`; see `embedded/pico/README.md`.

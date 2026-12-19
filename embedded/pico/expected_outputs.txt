@@ -1,0 +1,42 @@
+### pendulum_4b
+in[0] out=53
+in[1] out=-32
+in[2] out=-52
+in[3] out=0
+in[4] out=-247
+in[5] out=-757
+### pendulum_5b
+in[0] out=0
+in[1] out=-106
+in[2] out=49
+in[3] out=94
+in[4] out=-180
+in[5] out=-1388
+### bicycle_4b
+in[0] out=-27
+in[1] out=-139
+in[2] out=-149
+in[3] out=-74
+in[4] out=546
+in[5] out=421
+### bicycle_5b
+in[0] out=-81
+in[1] out=-329
+in[2] out=-363
+in[3] out=-357
+in[4] out=840
+in[5] out=991
+### pendulum_f32
+in[0] outbits=3c6b05ea out=0.0143447
+in[1] outbits=bd22c545 out=-0.0397389
+in[2] outbits=3d8aec5e out=0.0678336
+in[3] outbits=3d7f8db4 out=0.0623910
+in[4] outbits=bdb6daa6 out=-0.0892842
+in[5] outbits=bf14b8f9 out=-0.5809475
+### bicycle_f32
+in[0] outbits=bce211eb out=-0.0275964
+in[1] outbits=be2514d4 out=-0.1612123
+in[2] outbits=be316248 out=-0.1732265
+in[3] outbits=be0d2171 out=-0.1378229
+in[4] outbits=3ee7986d out=0.4523348
+in[5] outbits=3f11965d out=0.5687006

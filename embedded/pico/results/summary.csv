@@ -1,0 +1,15 @@
+controller,memory,float_impl,median_cycles_or_mean_over_6_inputs,ms_at_125MHz
+pendulum_4b,SRAM,n/a,99695,0.798
+pendulum_5b,SRAM,n/a,99889,0.799
+bicycle_4b,SRAM,n/a,102284,0.818
+bicycle_5b,SRAM,n/a,102478,0.820
+pendulum_f32,SRAM,libgcc,487187,3.897
+bicycle_f32,SRAM,libgcc,509590,4.077
+pendulum_f32,SRAM,SDK-ROM,346642,2.773
+bicycle_f32,SRAM,SDK-ROM,359477,2.876
+pendulum_4b,XIP,n/a,101423,0.811
+pendulum_5b,XIP,n/a,101617,0.813
+bicycle_4b,XIP,n/a,104012,0.832
+bicycle_5b,XIP,n/a,104206,0.834
+pendulum_f32,XIP,libgcc,528715,4.230
+bicycle_f32,XIP,libgcc,552517,4.420

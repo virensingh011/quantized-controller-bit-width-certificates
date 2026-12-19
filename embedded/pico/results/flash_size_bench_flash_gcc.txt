@@ -1,0 +1,7 @@
+controller      code    lib   data  total
+pendulum_4b      260    102   2024   2386
+pendulum_5b      264    102   2292   2658
+bicycle_4b       264    102   2056   2422
+bicycle_5b       268    102   2332   2702
+pendulum_f32     316   1736   8960  11012
+bicycle_f32      304   1736   9216  11256
